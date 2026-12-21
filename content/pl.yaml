@@ -1,0 +1,122 @@
+language: Polski
+locale: pl-PL
+skip: Przejdź do treści
+navigation: Nawigacja główna
+switcher: Język
+homeLink: Strona główna
+notFound: Nie udało się znaleźć tej strony.
+areasLabel: W czym mogę pomóc
+areaLink: Zobacz
+allAreas: Wszystkie tematy
+areaExamples: Nad czym możemy popracować
+backToTop: Na górę
+moreAbout: Więcej o mnie
+write: Napisz do mnie
+essay: Esej
+elsewhere: Znajdziesz mnie też tutaj
+
+home:
+  name: Życie z namysłem
+  description: Patryk Staniewski o własnym stylu, życiu we dwoje i pracy w branży technologicznej. Osobiste teksty i praktyczne wskazówki.
+  eyebrow: Osobiste teksty i praktyczne wskazówki
+  headline: |-
+    Życie
+    z *namysłem*.
+  intro: Mam na imię Patryk. Piszę o tym, co nosimy, jak żyjemy we dwoje i jak wygląda praca w IT.
+  imageAlt: Biała piana na błękitnej wodzie między skałami w słońcu.
+
+style:
+  name: Styl
+  slug: styl
+  description: Jak uporządkować szafę, rozpoznać dobry materiał i znaleźć ubrania, które pasują do Twojego stylu. Indywidualna pomoc w zakupach.
+  summary: Co warto zostawić w szafie, czego w niej brakuje i jak kupować ubrania, które naprawdę będziesz nosić.
+  intro: Zacznijmy od ubrań, po które sięgasz najczęściej. Co je łączy? I dlaczego pozostałe miesiącami wiszą na wieszakach?
+  imageAlt: Zbliżenie na splot tweedowej marynarki i kołnierzyk jasnej bawełnianej koszuli.
+  examples:
+    - title: Przegląd szafy
+      text: Pokaż mi kilka rzeczy, które nosisz na okrągło, i kilka takich, do których trudno Ci się przekonać. Poszukamy nowych zestawień i sprawdzimy, czy wystarczy drobna poprawka u krawca.
+    - title: Krótka lista zakupów
+      text: Jeśli szukasz czegoś konkretnego, mogę wybrać kilka propozycji w Twoim stylu i budżecie. Porównam na przykład wełniane płaszcze albo poszukam butów typu barefoot, które pasują do spodni w kant.
+  invitation: Napisz, czego szukasz albo co sprawia Ci kłopot, kiedy rano otwierasz szafę. Odpowiem, jak mogę pomóc i ile by to kosztowało.
+  subject: Styl i przegląd szafy
+
+together:
+  name: Razem
+  slug: razem
+  description: Wspólne wydatki, podział obowiązków i czas dla siebie. Praktyczne pomysły na to, jak układać sobie codzienność we dwoje.
+  summary: Jak dzielić wydatki i obowiązki, podejmować wspólne decyzje i przy tym mieć czas dla siebie.
+  intro: Kto pamięta o rachunkach? Ile z najbliższego weekendu jest już zaplanowane? Od takich drobiazgów w dużej mierze zależy, jak nam się razem żyje.
+  imageAlt: Dwa ceramiczne kubki z kawą na drewnianym stole w porannym słońcu.
+  examples:
+    - title: Wspólne wydatki
+      text: Możemy przyjrzeć się wydatkom z typowego miesiąca. Które są wspólne, które zostają po stronie każdego z osobna, a o których warto jeszcze porozmawiać? Pomogę na tej podstawie rozpisać prosty budżet na próbę.
+    - title: Kto o czym pamięta
+      text: Zrobienie zakupów to jedno. Ktoś jeszcze musi zaplanować obiady i sprawdzić, czego brakuje w lodówce. Możemy rozpisać zwykły tydzień i poszukać sposobu na to, żeby podzielić się również planowaniem.
+  invitation: Co w Waszym tygodniu można by uprościć? Wystarczy kilka słów, bez wchodzenia w prywatne szczegóły. Jeśli przyda się rozmowa, dam znać, co proponuję i ile by to kosztowało.
+  subject: Codzienność we dwoje
+
+career:
+  name: Kariera
+  slug: kariera
+  description: Przygotowanie do rozmowy rekrutacyjnej i pomoc w wyborze kolejnego kroku w IT. Spojrzenie z perspektywy osoby, która od około 15 lat tworzy oprogramowanie.
+  summary: Rekrutacja widziana z drugiej strony stołu. Jak przygotować się do rozmowy, zacząć pracę w IT i zdecydować, co dalej.
+  intro: Od około 15 lat tworzę oprogramowanie. W tym czasie prowadziłem rekrutacje, budowałem zespoły i pomagałem innym programistom w rozwoju. Mogę opowiedzieć, jak wygląda rekrutacja z drugiej strony stołu.
+  imageAlt: Otwarty notes, ołówek i laptop na drewnianym biurku przy oknie.
+  examples:
+    - title: Próbna rozmowa
+      text: Wybierz ogłoszenie o pracę i projekt, który dobrze znasz. Przećwiczymy rozmowę o Twojej roli, podjętych decyzjach i kompromisach. Powiem, o co dopytałbym na miejscu osoby prowadzącej rekrutację i dlaczego.
+    - title: Co dalej w IT
+      text: Możemy porównać to, czym chcesz się zajmować, z oczekiwaniami pracodawców. Pomoże nam to ustalić, nad czym warto teraz popracować, zarówno przed pierwszą pracą, jak i po kilku latach w branży.
+  invitation: Napisz, przed jaką decyzją stoisz albo do jakiej rozmowy się przygotowujesz. Odpowiem, czym konkretnie możemy się zająć i ile by to kosztowało.
+  subject: Praca w IT i przygotowanie do rekrutacji
+
+journal:
+  name: Dziennik
+  slug: dziennik
+  description: Eseje, praktyczne notatki i pomysły Patryka Staniewskiego. O stylu, życiu we dwoje, pracy w IT i nie tylko.
+  intro: Eseje, praktyczne notatki i czasem coś zupełnie z innej beczki. Piszę po polsku i po angielsku, nie zawsze o tym samym.
+  planned: W planach
+  published: Opublikowane teksty
+  view: Przejdź do dziennika
+  back: Wróć do dziennika
+  fallback: Dziennik po angielsku
+  untranslated: Ten tekst jest dostępny tylko po polsku.
+  otherLanguage: Po angielsku
+  ideas:
+    - area: style
+      title: Buty barefoot bez rezygnowania z własnego stylu
+    - area: together
+      title: Za co warto płacić ze wspólnego konta?
+    - area: career
+      title: Na co menedżerowie naprawdę zwracają uwagę podczas rozmów rekrutacyjnych
+    - area: essay
+      title: Jak 10 lat w World of Warcraft przygotowało mnie do dorosłości
+    - area: career
+      title: Czego zespół może się nauczyć z nieudanych projektów
+    - area: career
+      title: Współpraca frontendu i UX z perspektywy czasu
+    - area: career
+      title: Kiedy frontend próbował pisać po pythonowemu
+    - area: career
+      title: Jak pracować z AI i nie przestać samodzielnie myśleć
+
+about:
+  name: O mnie
+  slug: o-mnie
+  description: Kilka słów o Patryku Staniewskim, pracy nad oprogramowaniem, zainteresowaniu stylem i codziennych decyzjach, które podejmujemy razem.
+  intro: Nazywam się Patryk Staniewski. Mieszkam w Warszawie i od około 15 lat zajmuję się tworzeniem oprogramowania.
+  paragraphs:
+    - Tworzyłem produkty, prowadziłem projekty i rozmowy rekrutacyjne, pomagałem też innym programistom w rozwoju. W tej pracy szczególnie ciekawi mnie to, jak ludzie dochodzą do wspólnych decyzji.
+    - Poza pracą interesuję się stylem, tym, co i dlaczego kupujemy, a także tym, jak ułożyć sobie życie we dwoje i zachować w nim miejsce dla siebie.
+    - Piszę tu o tym, czego się nauczyłem, i o sprawach, które sam wciąż próbuję zrozumieć. Czasem mogę też pomóc komuś, kto stoi przed podobnym wyborem.
+
+contact:
+  name: Kontakt
+  slug: kontakt
+  description: Napisz do Patryka Staniewskiego w sprawie tekstu z dziennika, własnego stylu, organizacji życia we dwoje lub pracy w IT.
+  heading: Porozmawiajmy
+  intro: Chcesz poznać moje zdanie albo nawiązać do któregoś z tekstów? Napisz do mnie.
+  details: Jeśli szukasz indywidualnej pomocy, opisz krótko, nad czym się zastanawiasz i na czym Ci zależy. Zanim się na cokolwiek umówimy, dam znać, co mogę zaproponować i ile to będzie kosztować.
+  topics: Wybierz temat wiadomości
+  action: Napisz
+  language: Możesz pisać po polsku lub po angielsku.

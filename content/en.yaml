@@ -1,0 +1,122 @@
+language: English
+locale: en-GB
+skip: Skip to content
+navigation: Main navigation
+switcher: Language
+homeLink: Home
+notFound: I couldn’t find this page.
+areasLabel: Ways I can help
+areaLink: Explore
+allAreas: All areas
+areaExamples: What we can work on
+backToTop: Back to top
+moreAbout: More about me
+write: Write to me
+essay: Essay
+elsewhere: Elsewhere
+
+home:
+  name: A more considered life
+  description: Personal essays and practical guidance from Patryk Staniewski on style, everyday life as a couple and careers in technology.
+  eyebrow: Personal essays & practical guidance
+  headline: |-
+    A more
+    *considered* life.
+  intro: I’m Patryk. I write about what we wear, how we live together and what it’s like to work in tech.
+  imageAlt: White foam swirling in deep blue water between sunlit rocks.
+
+style:
+  name: Style
+  slug: style
+  description: Personal style, wardrobe reviews and shopping recommendations, from choosing fabrics to finding barefoot shoes that work with your clothes.
+  summary: A wardrobe that fits your everyday life. What to keep, what to look for and what to leave on the rail.
+  intro: The clothes you wear most are a good place to start. What do they have in common, and why do the others stay on the hanger?
+  imageAlt: A close view of a textured tweed jacket and a pale cotton shirt.
+  examples:
+    - title: A look at your wardrobe
+      text: Show me a few things you wear often and a few you never reach for. We can put together outfits from what you own and see where a different cut or an alteration might help.
+    - title: A personal shortlist
+      text: If you have a particular gap to fill, I can look for options that suit your taste and budget. That might mean comparing wool coats or finding a pair of barefoot shoes that works with tailored trousers.
+  invitation: Tell me what you’re trying to find or which part of getting dressed takes the most thought. I’ll let you know how I could help and what it would cost.
+  subject: Personal style and wardrobe
+
+together:
+  name: Together
+  slug: together
+  description: Practical conversations about shared expenses, household routines and making room for individual priorities when you live with a partner.
+  summary: Practical ways to share expenses, divide everyday tasks and make decisions while keeping some room for yourselves.
+  intro: Who keeps track of the bills? How much of the weekend is already spoken for? Small arrangements shape what it feels like to live together.
+  imageAlt: Two ceramic cups in the morning light on a wooden kitchen table.
+  examples:
+    - title: Sharing expenses
+      text: We can take an ordinary month and sort expenses into three groups. What’s shared, what’s personal and what still needs a conversation? I can help you turn that into a simple budget to try.
+    - title: The work of running a home
+      text: Doing the shopping is one job. Noticing what’s missing and planning the meals are two more. We can map out a typical week and look for a fairer way to share both the planning and the doing.
+  invitation: What’s one part of your week you’d like to make easier? A few lines are enough, without any personal details. If a conversation would help, I’ll suggest what we could cover and what it would cost.
+  subject: Organising life together
+
+career:
+  name: Career
+  slug: career
+  description: One-to-one help with interviews and career decisions in technology, drawing on about 15 years of building software, interviewing and working with engineers.
+  summary: A view from the hiring side of the table. Preparing for interviews, starting out in tech and deciding what comes next.
+  intro: In about 15 years of building software, I’ve interviewed candidates, put teams together and helped engineers grow. I can share what that looks like from the hiring side.
+  imageAlt: A notebook and a laptop on a wooden desk beside a window.
+  examples:
+    - title: An interview rehearsal
+      text: Bring a job description and a project you know well. We can practise a conversation about the choices you made, the trade-offs and your part in the work. I’ll flag where I’d ask a follow-up question and why.
+    - title: Your next step in tech
+      text: Whether you’re looking for a first role or wondering what to do next, we can compare the work you want with what employers ask for and pick a useful next step.
+  invitation: Tell me about the decision you’re facing or the interview you have coming up. I’ll reply with what we could cover together and what I’d charge.
+  subject: Career guidance and interview preparation
+
+journal:
+  name: Journal
+  slug: journal
+  description: Essays, practical notes and ideas from Patryk Staniewski on personal style, living together, technology and the occasional detour.
+  intro: Essays, practical notes and the occasional detour. I write in English and Polish, sometimes about different things.
+  planned: Planned articles
+  published: Published articles
+  view: View journal
+  back: Back to journal
+  fallback: Polish journal
+  untranslated: This article is available in English only.
+  otherLanguage: In Polish
+  ideas:
+    - area: style
+      title: Barefoot shoes without compromising personal style
+    - area: together
+      title: Which expenses belong in a shared account?
+    - area: career
+      title: What hiring managers actually look for in interviews
+    - area: essay
+      title: How 10 years of World of Warcraft prepared me for adulthood
+    - area: career
+      title: What your team can learn from failed projects
+    - area: career
+      title: "Frontend and UX teamwork: a retrospective"
+    - area: career
+      title: When frontend tried to be Pythony
+    - area: career
+      title: Working with AI without losing the ability to think independently
+
+about:
+  name: About
+  slug: about
+  description: A short introduction to Patryk Staniewski and his interests in software engineering, personal style and the everyday decisions we make together.
+  intro: I’m Patryk Staniewski. I live in Warsaw and I’ve spent about 15 years working in software engineering.
+  paragraphs:
+    - I’ve built products, led projects, interviewed candidates and helped engineers grow. Some of the most interesting questions in that work come down to how people make decisions together.
+    - Outside of technology, I’m interested in personal style, the things we choose to buy and how we make a life with someone while keeping a little space of our own.
+    - I write here to share what I’ve learned and to think through the questions I still have. Sometimes I can help someone else with a similar decision.
+
+contact:
+  name: Contact
+  slug: contact
+  description: Email Patryk Staniewski about a piece in the journal, personal style, organising life together or your career in technology.
+  heading: Let’s talk
+  intro: If you’d like a second opinion or want to ask about something I’ve written, send me a few lines.
+  details: For individual help, tell me what you’re weighing up and what you’d like to come away with. I’ll reply with a suggestion and a fee before we agree to anything.
+  topics: Write about a specific topic
+  action: Email me
+  language: You can write in English or Polish.
