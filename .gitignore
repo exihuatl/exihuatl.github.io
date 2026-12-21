@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+dist/
+reports/
+
+# Keep camera exports and their EXIF data local. Publish optimised copies from public/images.
+/IMG_*.jpeg
